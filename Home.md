@@ -42,7 +42,7 @@ about Downloading, Installing and Enabling Plugins in general. That
 dedicated page can be found here: [Plugins - Install and Enable][].
 
 AIS-Radar-pi can be downloaded from
-<http://www.opencpn.org/index.html>  
+<https://www.opencpn.org/OpenCPN/info/downloadplugins.html>  
   
 Click "**Downloads**"  
 ![watchdog\_19056\_001\_ocpn\_downloads.jpg][]
