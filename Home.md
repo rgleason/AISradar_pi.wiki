@@ -82,10 +82,10 @@ Click **Tools**-**Options**-**Plugins**
 Scroll
 
   [1]: indexmenu_n>1
-  [What and Why]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display#what_and_why
-  [Installation]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display#installation
-  [Standard Actions]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display#standard_actions
-  [Operation]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display#operation
+  [What and Why]: https://github.com/rgleason/AISradar_pi/wiki/Home#what_and_why
+  [Installation]: https://github.com/rgleason/AISradar_pi/wiki/Home#installation
+  [Standard Actions]: https://github.com/rgleason/AISradar_pi/wiki/Home#standard_actions
+  [Operation]: https://github.com/rgleason/AISradar_pi/wiki/Home#operation
   [Remarks]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display#remarks
   [Github Repository - Nohal branch "Packaging"]: https://github.com/nohal/aisradar_pi
   [Original Github Repository]: https://github.com/Verezano/radar_pi
