@@ -82,7 +82,7 @@ Click **Tools**-**Options**-**Plugins**
 Scroll
 
   [1]: indexmenu_n>1
-  [What and Why]: https://github.com/rgleason/AISradar_pi/wiki/Home#what_and_why
+  [What and Why]: /wiki/Home#what_and_why
   [Installation]: https://github.com/rgleason/AISradar_pi/wiki/Home#installation
   [Standard Actions]: https://github.com/rgleason/AISradar_pi/wiki/Home#standard_actions
   [Operation]: https://github.com/rgleason/AISradar_pi/wiki/Home#operation
