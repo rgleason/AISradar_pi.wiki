@@ -80,6 +80,7 @@ Click **Tools**-**Options**-**Plugins**
 ![object\_search\_05.jpg][]
 
 Scroll
+
   [1]: indexmenu_n>1
   [What and Why]: https://github.com/rgleason/AISradar_pi/wiki#what-and-why
   [Installation]: https://github.com/rgleason/AISradar_pi/wiki#installation
