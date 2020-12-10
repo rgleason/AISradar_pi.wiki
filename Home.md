@@ -80,7 +80,6 @@ Click **Tools**-**Options**-**Plugins**
 ![object\_search\_05.jpg][]
 
 Scroll
-
   [1]: indexmenu_n>1
   [What and Why]: https://github.com/rgleason/AISradar_pi/wiki#what-and-why
   [Installation]: https://github.com/rgleason/AISradar_pi/wiki#installation
@@ -93,6 +92,6 @@ Scroll
   [Back to top of page ↑]: https://github.com/rgleason/AISradar_pi/wiki/Home
   [Plugins - Install and Enable]: https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:install_and_enable
   [watchdog\_19056\_001\_ocpn\_downloads.jpg]: /opencpn/manual/plugins/watchdog/watchdog_19056_001_ocpn_downloads.jpg
-  [2]: /opencpn/manual/plugins/ais_radar/ais_radar_download.jpg
+  [2]: https://www.opencpn.org/OpenCPN/info/downloadplugins.html
   [object\_search\_04.jpg]: /opencpn/manual/plugins/utility_plugins/object_search_04.jpg
   [object\_search\_05.jpg]: /opencpn/manual/plugins/utility_plugins/object_search_05.jpg
