@@ -91,7 +91,7 @@ Scroll
   [Original Github Repository]: https://github.com/Verezano/radar_pi
   [AIS Radar Plugin]: http://www.cruisersforum.com/forums/f134/ais-radar-plugin-missing-information-190125.html
   [Back to top of page ↑]: https://github.com/rgleason/AISradar_pi/wiki/Home
-  [Plugins - Install and Enable]: https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn/opencpn_user_manual/plugins/install_and_enable
+  [Plugins - Install and Enable]: https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:install_and_enable
   [watchdog\_19056\_001\_ocpn\_downloads.jpg]: /opencpn/manual/plugins/watchdog/watchdog_19056_001_ocpn_downloads.jpg
   [2]: /opencpn/manual/plugins/ais_radar/ais_radar_download.jpg
   [object\_search\_04.jpg]: /opencpn/manual/plugins/utility_plugins/object_search_04.jpg
