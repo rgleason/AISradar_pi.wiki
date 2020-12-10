@@ -82,8 +82,8 @@ Click **Tools**-**Options**-**Plugins**
 Scroll
 
   [1]: indexmenu_n>1
-  [What and Why]: /wiki/Home#what_and_why
-  [Installation]: https://github.com/rgleason/AISradar_pi/wiki/Home#installation
+  [What and Why]: https://github.com/rgleason/AISradar_pi/wiki#what-and-why
+  [Installation]: https://github.com/rgleason/AISradar_pi/wiki#installation
   [Standard Actions]: https://github.com/rgleason/AISradar_pi/wiki/Home#standard_actions
   [Operation]: https://github.com/rgleason/AISradar_pi/wiki/Home#operation
   [Remarks]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display#remarks
