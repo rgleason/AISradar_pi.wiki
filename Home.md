@@ -84,13 +84,13 @@ Scroll
   [1]: indexmenu_n>1
   [What and Why]: https://github.com/rgleason/AISradar_pi/wiki#what-and-why
   [Installation]: https://github.com/rgleason/AISradar_pi/wiki#installation
-  [Standard Actions]: https://github.com/rgleason/AISradar_pi/wiki/Home#standard_actions
-  [Operation]: https://github.com/rgleason/AISradar_pi/wiki/Home#operation
-  [Remarks]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display#remarks
+  [Standard Actions]: https://github.com/rgleason/AISradar_pi/wiki/#standard_actions
+  [Operation]: https://github.com/rgleason/AISradar_pi/wiki/#operation
+  [Remarks]: https://github.com/rgleason/AISradar_pi/wiki/#remarks
   [Github Repository - Nohal branch "Packaging"]: https://github.com/nohal/aisradar_pi
   [Original Github Repository]: https://github.com/Verezano/radar_pi
   [AIS Radar Plugin]: http://www.cruisersforum.com/forums/f134/ais-radar-plugin-missing-information-190125.html
-  [Back to top of page ↑]: /opencpn/opencpn_user_manual/plugins/ais_radar/ais_radar_display
+  [Back to top of page ↑]: https://github.com/rgleason/AISradar_pi/wiki/
   [Plugins - Install and Enable]: /opencpn/opencpn_user_manual/plugins/install_and_enable
   [watchdog\_19056\_001\_ocpn\_downloads.jpg]: /opencpn/manual/plugins/watchdog/watchdog_19056_001_ocpn_downloads.jpg
   [2]: /opencpn/manual/plugins/ais_radar/ais_radar_download.jpg
